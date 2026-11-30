@@ -120,3 +120,5 @@ Source code: [AGPL-3.0-or-later](LICENSE). Qwen and third-party dependencies ret
 
 - [pact-conformance](https://github.com/Balanov/pact-conformance) — a GitHub Action that verifies a payment trail in CI and ships a badge.
 - [awesome-pact](https://github.com/Balanov/awesome-pact) — implementations, merchants, adapters and writing about verifiable agent payments. Add yours in one line.
+
+- [balanov.pro](https://balanov.pro/ai-agents-for-business/) - the wider ecosystem: practical pages on AI agents, contracts and verification (in Russian).
