@@ -10,6 +10,8 @@ BAIagent first investigates what the company sells, customer feedback, competito
 
 **SHA-256:** `3ffae27317bb26b6a620ea04990b4b8ec7ddaa0457ef3e8f9b064d16dace52be`
 
+**Track it.** [Star the repository](https://github.com/Balanov/baiagent-director) · [Release notes](https://github.com/Balanov/baiagent-director/releases/tag/v1.3.0) · [Free version page](https://baiagent.ru/free/) · [Web audit](https://baiagent.ru/xray/)
+
 <div align="center">
   <img src="docs/readme/demo.gif" alt="BAIagent workflow from entering a company website to a sourced hypothesis and measurable pilot, using real application screens" width="100%">
   <p><sub>Real application screens: website input, research result and pilot plan.</sub></p>
