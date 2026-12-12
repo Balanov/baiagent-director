@@ -12,6 +12,8 @@
 
 [Исходный код на GitHub](https://github.com/Balanov/baiagent-director) · [GitHub Release 1.3.0](https://github.com/Balanov/baiagent-director/releases/tag/v1.3.0)
 
+**Следите за проектом.** [Поставьте звезду](https://github.com/Balanov/baiagent-director) · [Релизы](https://github.com/Balanov/baiagent-director/releases)
+
 <div align="center">
   <img src="docs/readme/demo.gif" alt="BAIagent: от сайта компании к исследованию с источниками и измеримому пилоту, настоящие экраны приложения" width="100%">
   <p><sub>Настоящие экраны: ввод сайта, результат исследования и пилотный план.</sub></p>
